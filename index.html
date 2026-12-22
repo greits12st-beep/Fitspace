@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
-    <meta name="theme-color" content="#0D0C0B" />
+    <meta name="theme-color" content="#262421" />
     <meta name="color-scheme" content="dark" />
     <meta name="description" content="Fit Space — личный фитнес-кабинет: КБЖУ, тренировки, упражнения и прогресс." />
     <!-- Доступ только для участников закрытого канала (v0.46). Пустой fs-access-api = проверка выключена. docs/ACCESS.md -->
     <meta name="fs-access-api" content="https://fitspace-access.greits12-st.workers.dev" />
+    <meta name="fs-food-api" content="https://fitspace-food.greits12-st.workers.dev" />
     <meta name="fs-join-url" content="" />
     <meta name="fs-bot-url" content="https://t.me/fitspace_sava_app_bot" />
     <title>Fit Space</title>
@@ -27,7 +28,7 @@
           if (!r) { r = document.createElement('div'); (document.body || document.documentElement).appendChild(r); }
           var tg = window.Telegram && window.Telegram.WebApp;
           var info = (errs.join('\n') || 'Приложение не загрузилось за 10 секунд') + '\n\n' + navigator.userAgent + '\nTelegram SDK: ' + (window.__tgLoad || '?') + '\nTelegram: ' + ((tg && tg.version) || 'нет') + ' · ' + ((tg && tg.platform) || '');
-          r.innerHTML = '<div style="min-height:100vh;padding:24px;background:#0D0C0B;color:#fff;font:15px -apple-system,Segoe UI,sans-serif"><h2 style="margin:0 0 8px">Fit Space не запустился</h2><p style="color:#A1A1AA;margin:0 0 16px">Сделай скриншот этого экрана и отправь разработчику. Попробуй обновить Telegram.</p><pre style="white-space:pre-wrap;word-break:break-word;color:#FCA5A5;font-size:12px;margin:0"></pre><button style="margin-top:20px;padding:12px 18px;border:0;border-radius:12px;background:#FF5B1F;color:#fff;font-weight:600" onclick="location.reload()">Обновить</button></div>';
+          r.innerHTML = '<div style="min-height:100vh;padding:24px;background:#262421;color:#fff;font:15px -apple-system,Segoe UI,sans-serif"><h2 style="margin:0 0 8px">Fit Space не запустился</h2><p style="color:#A1A1AA;margin:0 0 16px">Сделай скриншот этого экрана и отправь разработчику. Попробуй обновить Telegram.</p><pre style="white-space:pre-wrap;word-break:break-word;color:#FCA5A5;font-size:12px;margin:0"></pre><button style="margin-top:20px;padding:12px 18px;border:0;border-radius:12px;background:#FF6A30;color:#fff;font-weight:600" onclick="location.reload()">Обновить</button></div>';
           r.querySelector('pre').textContent = info;
         }, 10000);
       })();
@@ -49,10 +50,10 @@
         next(0);
       })();
     </script>
-    <link rel="stylesheet" href="main.css?v=0.54" />
+    <link rel="stylesheet" href="main.css?v=0.55" />
   </head>
   <body>
     <div id="root"></div>
-    <script src="main.js?v=0.54"></script>
+    <script src="main.js?v=0.55"></script>
   </body>
 </html>
