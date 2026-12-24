@@ -30,6 +30,8 @@
           var info = (errs.join('\n') || 'Приложение не загрузилось за 10 секунд') + '\n\n' + navigator.userAgent + '\nTelegram SDK: ' + (window.__tgLoad || '?') + '\nTelegram: ' + ((tg && tg.version) || 'нет') + ' · ' + ((tg && tg.platform) || '');
           r.innerHTML = '<div style="min-height:100vh;padding:24px;background:#262421;color:#fff;font:15px -apple-system,Segoe UI,sans-serif"><h2 style="margin:0 0 8px">Fit Space не запустился</h2><p style="color:#A1A1AA;margin:0 0 16px">Сделай скриншот этого экрана и отправь разработчику. Попробуй обновить Telegram.</p><pre style="white-space:pre-wrap;word-break:break-word;color:#FCA5A5;font-size:12px;margin:0"></pre><button style="margin-top:20px;padding:12px 18px;border:0;border-radius:12px;background:#FF6A30;color:#fff;font-weight:600" onclick="location.reload()">Обновить</button></div>';
           r.querySelector('pre').textContent = info;
+          var en = false; try { en = localStorage.getItem('fs-lang') === 'en'; } catch (e) {}
+          if (en) { r.querySelector('h2').textContent = 'Fit Space didn\'t start'; r.querySelector('p').textContent = 'Take a screenshot of this screen and send it to the developer. Try updating Telegram.'; r.querySelector('button').textContent = 'Reload'; }
         }, 10000);
       })();
     </script>
@@ -50,10 +52,10 @@
         next(0);
       })();
     </script>
-    <link rel="stylesheet" href="main.css?v=0.56" />
+    <link rel="stylesheet" href="main.css?v=0.57" />
   </head>
   <body>
     <div id="root"></div>
-    <script src="main.js?v=0.56"></script>
+    <script src="main.js?v=0.57"></script>
   </body>
 </html>
